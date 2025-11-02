@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>Quiz 100 câu - Kiểm thử phần mềm</title>
+	<link rel="stylesheet" href="styles.css">
+	<script defer src="app.js"></script>
+</head>
+<body>
+	<main class="container">
+		<h1>Quiz 100 câu - Kiểm thử phần mềm</h1>
+		<div id="progress" class="progress">Câu <span id="current">0</span> / <span id="total">0</span></div>
+
+		<section id="quiz" class="quiz">
+			<div id="question" class="question">Loading...</div>
+
+			<label for="answer">Đáp án:</label>
+			<input id="answer" type="text" autocomplete="off" />
+
+							<div class="controls">
+								<button id="backBtn" disabled>Quay lại</button>
+								<button id="checkBtn">Kiểm tra</button>
+								<button id="nextBtn" disabled>Tiếp theo</button>
+								<button id="clearBtn" title="Xóa tiến trình đã lưu">Xóa tiến trình</button>
+							</div>
+
+			<div id="feedback" class="feedback" aria-live="polite"></div>
+		</section>
+
+		<section id="summary" class="summary hidden">
+			<h2>Kết quả</h2>
+			<p id="score"></p>
+			<div id="wrongList"></div>
+			<button id="restartBtn">Làm lại từ đầu</button>
+		</section>
+	</main>
+</body>
+</html>
+
